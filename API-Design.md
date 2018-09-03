@@ -20,3 +20,10 @@ These are the orchestration APIs
 ## System Layer
 
 Each downstream system should have a system API which knows how to integrate with that system.
+
+
+
+
+
+TODO: Add Class diagrams?
+Show component diagram integration between each API and system and channel
