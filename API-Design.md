@@ -22,8 +22,5 @@ These are the orchestration APIs
 Each downstream system should have a system API which knows how to integrate with that system.
 
 
+![](https://github.com/DeloitteDigitalUK/meetingroombot/blob/master/design/images/Meety%20AWS%20Node%20microservices.png?raw=true)
 
-
-
-TODO: Add Class diagrams?
-Show component diagram integration between each API and system and channel
